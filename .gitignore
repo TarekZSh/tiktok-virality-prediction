@@ -205,3 +205,25 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# ---- Project-specific ----
+.DS_Store
+.venv*/
+archive/
+catboost_info/
+
+# Raw / large data stays local (scraped videos, usernames, captions)
+videos/
+fixed_videos/
+frames/
+data/*
+!data/extracted_tiktok_features.csv
+!data/processed_dataset.csv
+!data/processed_dataset_with_time_features.csv
+!data/tiktok_features_enriched.csv.gz
+!data/processed_dataset_enriched.csv.gz
+!data/README.md
+
+# Trained model binaries
+*.pkl
+models/

@@ -1,0 +1,580 @@
+animals:
+- a bear
+- a bird
+- a camel
+- a cat
+- a chicken
+- a cow
+- a dog
+- a dolphin
+- a duck
+- an eagle
+- an elephant
+- a fish
+- a fox
+- a giraffe
+- a goat
+- a horse
+- a lion
+- a monkey
+- a parrot
+- a rabbit
+- a shark
+- a sheep
+- a tiger
+- a whale
+- a wolf
+- a zebra
+artistic_actions:
+- a person acting
+- a person composing
+- a person dancing
+- a person drawing
+- a person filming
+- a person painting
+- a person performing
+- a person photographing
+- a person playing
+- a person rapping
+- a person recording
+- a person sculpting
+- a person sing
+asmr:
+- asmr crunching
+- asmr haircut
+- asmr slime
+- asmr tapping
+- asmr whisper
+beauty_grooming:
+- barber
+- beard trim
+- contour
+- eyeliner
+- foundation
+- hair styling
+- haircut
+- lipstick
+- makeup
+- manicure
+- mascara
+- nail art
+- pedicure
+- skincare routine
+body_language:
+- a person crossing arms
+- a person folding arms
+- a person shrugging
+- people shaking hands
+- people holding hands
+- a person kneeling
+- a person crouching
+- a confident posture
+- a relaxed stance
+communication:
+- a person announcing
+- a person answerring
+- a person asking
+- a person chatting
+- a person debating
+- a person discussing
+- a person explainning
+- a person interviewing
+- a person joking
+- a person narrating
+- a person presenting
+- a person shoutting
+- a person speakking
+- a person talking
+- a person telling
+- a person whisperring
+conflict_actions:
+- a person arguing
+- a person attacking
+- a person bullying
+- a person competing
+- a person fighting
+- a person kicking
+- a person protesting
+- a person punching
+- a person shootting
+- a person shoutting
+- a person yelling
+creatures:
+- an alien
+- a dragon
+- a ghost
+- a monster
+- a robot
+- a spirit
+- a zombie
+crises:
+- during a accident
+- during a earthquake
+- during a emergency
+- during a evacuation
+- during a fire
+- during a flood
+- during a illness
+- during a injury
+- during a rescue
+- during a war
+cultural:
+- celebrating christmas
+- dance culture
+- celebrating diwali
+- celebrating eid
+- celebrating hanukkah
+- holiday culture
+- celebrating passover
+- celebrating ramadan
+- ritual culture
+- tradition culture
+- traditional culture
+diy_crafts:
+- 3D printing
+- ceramics
+- crochet
+- embroidery
+- home repair
+- ikea hack
+- knitting
+- lego build
+- organizing
+- pottery
+- resin art
+- room makeover
+- woodworking
+emotions:
+- a afraid person
+- a angry person
+- a anxious person
+- a ashamed person
+- a bored person
+- a calm person
+- a confused person
+- a disgusted person
+- a embarrassed person
+- a excited person
+- feeling fear
+- feeling grief
+- a happy person
+- feeling hate
+- feeling joy
+- a lonely person
+- feeling love
+- a nervous person
+- a proud person
+- feeling rage
+- a relaxed person
+- a sad person
+- a scared person
+- a shocked person
+- a surprised person
+- a tired person
+- a worried person
+events:
+- at a birthday
+- at a ceremony
+- at a competition
+- at a concert
+- at a exhibition
+- at a festival
+- at a graduation
+- at a match
+- at a parade
+- at a party
+- at a wedding
+facial:
+- a person blushing
+- a person crying
+- a person frowning
+- a person glaring
+- a person grimacing
+- a person laughing
+- a person smiling
+- a person with tears
+- a person winking
+- a person yawning
+fashion_styles:
+- evening dress
+- formal wear
+- hijab fashion
+- outfit of the day
+- retro style
+- sportswear
+- streetwear outfit
+- thrift haul
+- traditional dress
+finance_business:
+- counting money
+- crypto trading
+- invoice
+- real estate tour
+- small business
+- stock chart
+fitness_exercise:
+- bench press
+- boxing bag
+- deadlifts
+- jump rope
+- pilates
+- pull ups
+- push ups
+- squats
+- stretching
+- treadmill run
+- yoga pose
+food_cuisine:
+- burger
+- cake
+- chocolate
+- coffee brewing
+- cookies
+- falafel
+- hummus
+- kanafeh
+- kebab
+- latte art
+- maqluba
+- pasta
+- pizza
+- ramen
+- shawarma
+- sushi
+- tea ceremony
+gaming_streaming:
+- console gaming
+- esports match
+- mobile gaming
+- pc gaming
+- speedrun
+- streaming gameplay
+- vtuber stream
+general_activities:
+- a person celebrating
+- a person cleanning
+- a person climbing
+- a person cookking
+- a person dancing
+- a person drinking
+- a person driving
+- a person eatting
+- a person filming
+- a person fixing
+- a person jumping
+- a person meditating
+- a person playing
+- a person praying
+- a person recording
+- a person running
+- a person shopping
+- a person sing
+- a person studying
+- a person swimming
+- a person teaching
+- a person trainning
+- a person walking
+- a person working
+- a person worshipping
+gestures:
+- a person applaudding
+- a person bowing
+- a person clapping
+- a person crying
+- people shaking hands
+- people giving a high five
+- a person hugging
+- a person nodding
+- a person pointing
+- a person saluting
+- a person smiling
+- a person waving
+groups:
+- a group of army
+- an audience
+- a group of band
+- a group of choir
+- a group of class
+- a community
+- a group of company
+- a crowd
+- a family
+- a group of friends
+- a group of police
+- a group of school
+- a group of team
+health_wellness:
+- breathwork
+- healthy meal prep
+- ice bath
+- meditation
+- sauna
+- yoga class
+home_decor:
+- boho decor
+- interior design
+- minimalist room
+- plants decor
+- smart lighting
+- wall art
+lighting:
+- backlit scene
+- bright lighting
+- candlelight lighting
+- dark lighting
+- dim lighting
+- firelight lighting
+- neon lighting
+- shadowy scene
+- spotlight lighting
+- torchlight lighting
+love_actions:
+- a person admiring
+- a person caressing
+- a person cherishing
+- a person comforting
+- a person cuddling
+- a person embracing
+- a person flirting
+- a person handholding
+- a person holding
+- a person hugging
+- a person kissing
+- a person loving
+- a person marrying
+- a person proposing
+- a person supporting
+mood:
+- celebratory mood
+- chaotic mood
+- dramatic mood
+- joyful mood
+- melancholic mood
+- mysterious mood
+- nostalgic mood
+- peaceful mood
+- playful mood
+- romantic mood
+- serious mood
+- tense mood
+nature_landscapes:
+- aurora borealis
+- canyon
+- coral reef
+- lake
+- ocean
+- river
+- sand dunes
+- snowy peak
+- sunflower field
+- vineyard
+- waterfall
+objects:
+- a ball
+- a bicycle
+- a bike
+- a book
+- a bus
+- a camera
+- a car
+- a drone
+- a flag
+- a guitar
+- a knife
+- a lantern
+- a laptop
+- a microphone
+- a motorcycle
+- a phone
+- a piano
+- a ring
+- a sword
+- a tool
+- a truck
+parenting_kids:
+- baby crawling
+- changing a diaper
+- family vlog
+- feeding a baby
+- playing with toddler
+performance:
+- a person acting
+- a person dancing
+- a DJ performing
+- a person performing
+- a person playing
+- a person reciting
+- a person sing
+pets_extra:
+- cat meme
+- dog trick
+- kitten
+- pet grooming
+- puppy
+- walking the dog
+pranks_comedy:
+- comedy sketch
+- parody
+- practical joke
+- prank
+- satire
+- stand up comedy
+rituals:
+- getting baptized
+- a person blessing
+- a person fasting
+- at a funeral
+- a person meditating
+- on a pilgrimage
+- on a pilgrimage
+- a person praying
+- a person ritualizing
+- at a wedding
+- a person worshipping
+setting_type:
+- indoor scene
+- outdoor scene
+- urban street
+- rural area
+- natural landscape
+- in a forest
+- on a beach
+- in a desert
+- in the mountains
+- in a city
+- in a village
+- on a campus
+sports:
+- playing basketball
+- a person boxing
+- a person cycling
+- playing football
+- playing gymnastics
+- a person running
+- a person skating
+- a person skiing
+- playing soccer
+- a person surfing
+- a person swimming
+- playing tennis
+- a person wrestling
+- doing yoga
+study_education:
+- coding tutorial
+- language learning
+- math tutorial
+- physics experiment
+- studying
+- taking notes
+- whiteboard lesson
+symbols:
+- badge symbol
+- crescent symbol
+- cross symbol
+- crown symbol
+- flag symbol
+- heart symbol
+- logo symbol
+- ring symbol
+- star symbol
+tech_gadgets:
+- VR headset
+- building a PC
+- coding on laptop
+- drone footage
+- robot arm
+- soldering electronics
+- unboxing smartphone
+technology:
+- a person calling
+- a person chatting
+- a person coding
+- a person downloadding
+- a person editting
+- a person filming
+- a person messaging
+- a person posting
+- a person programming
+- a person recording
+- a person renderring
+- a person streamming
+- a person texting
+- a person uploadding
+time:
+- in the afternoon
+- in autumn
+- in the evening
+- in the fall
+- at midnight
+- in the morning
+- at night
+- at noon
+- in spring
+- in summer
+- at sunrise
+- at sunset
+- today
+- tomorrow
+- in winter
+- yesterday
+travel:
+- a person commuting
+- a person driving
+- a person flying
+- a person hiking
+- on a journey
+- a person riding
+- a person sailling
+- on a travel
+- a person walking
+travel_tourism:
+- airplane window view
+- airport
+- beach resort
+- camping tent
+- city skyline
+- hiking trail
+- hotel room
+- market street
+- old town
+- passport
+vehicle_motifs:
+- airplane takeoff
+- bicycle stunt
+- drifting
+- helicopter
+- motorcycle wheelie
+- sailing boat
+- sports car
+- train passing
+weather:
+- in clear weather
+- in cloudy weather
+- in cold weather
+- in fog weather
+- in foggy weather
+- in hot weather
+- in rain
+- in rainy weather
+- in snow
+- in snowy weather
+- in storm weather
+- in stormy weather
+- in sunny weather
+- in wind weather
+- in windy weather
+work_tasks:
+- a person assembling
+- a person baking
+- a person building
+- a person cleanning
+- a person coding
+- a person cookking
+- a person designing
+- a person farming
+- a person repairring
+- a person serving
+- a person studying
+- a person teaching
+- a person trainning
+- a person writing

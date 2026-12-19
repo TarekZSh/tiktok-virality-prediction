@@ -1,0 +1,58 @@
+[
+  {
+    "target": "play_count",
+    "models": [
+      "CatBoost",
+      "HistGBR",
+      "LightGBM"
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "note": "Ensemble = simple average of tuned LightGBM, CatBoost, HistGBR"
+  },
+  {
+    "target": "like_count",
+    "models": [
+      "CatBoost",
+      "HistGBR",
+      "LightGBM"
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "note": "Ensemble = simple average of tuned LightGBM, CatBoost, HistGBR"
+  },
+  {
+    "target": "share_count",
+    "models": [
+      "CatBoost",
+      "HistGBR",
+      "LightGBM"
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "note": "Ensemble = simple average of tuned LightGBM, CatBoost, HistGBR"
+  },
+  {
+    "target": "comment_count",
+    "models": [
+      "CatBoost",
+      "HistGBR",
+      "LightGBM"
+    ],
+    "weights": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "note": "Ensemble = simple average of tuned LightGBM, CatBoost, HistGBR"
+  }
+]

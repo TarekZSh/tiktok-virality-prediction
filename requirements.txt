@@ -1,0 +1,28 @@
+# Core
+numpy
+pandas
+scikit-learn
+lightgbm
+xgboost
+catboost
+optuna
+joblib
+matplotlib
+tqdm
+pyyaml
+
+# Data collection
+TikTokApi
+playwright
+
+# Video / audio / vision feature extraction
+opencv-python
+moviepy
+imageio-ffmpeg
+librosa
+soundfile
+pytesseract
+ultralytics
+Pillow
+torch
+transformers
